@@ -1,0 +1,6 @@
+REJECTED line 2: missing value
+REJECTED line 3: weight exceeds vehicle_capacity
+Allocated: 1, Unallocated: 2 (invalid rows: 2)
+exit_code=2
+expected: 2 [SYN-6 SYN-7] [SYN-8]
+observed: 2 [SYN-6 SYN-7] [SYN-8]

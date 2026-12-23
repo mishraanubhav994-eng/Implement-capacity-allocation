@@ -1,0 +1,4 @@
+ERROR: cannot open file: tests/inputs/no_such_file.csv
+exit_code=1
+expected: 1 1
+observed: 1 1

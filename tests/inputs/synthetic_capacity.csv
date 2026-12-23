@@ -1,0 +1,6 @@
+shipment_id,zone,weight,priority,vehicle_capacity
+SYN-1,A,30,high,90
+SYN-2,A,21,high,90
+SYN-3,A,20,low,90
+SYN-4,A,60,medium,90
+SYN-5,Z,5,low,90

@@ -1,0 +1,4 @@
+vehicle_id,zone,capacity,load,remaining
+SYN-VEH-A1,A,50,40,10
+SYN-VEH-B1,B,50,0,50
+SYN-VEH-C1,C,50,0,50

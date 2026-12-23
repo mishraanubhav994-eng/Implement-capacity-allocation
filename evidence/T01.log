@@ -1,0 +1,4 @@
+Allocated: 16, Unallocated: 8 (invalid rows: 0)
+exit_code=0
+expected: 0 16 [48 45 49] [0017 0024 0001 0005 0006 0009 0011 0012]
+observed: 0 16 [48 45 49] [0017 0024 0001 0005 0006 0009 0011 0012]

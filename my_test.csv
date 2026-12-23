@@ -1,0 +1,3 @@
+shipment_id,zone,weight,priority,vehicle_capacity
+X1,A,40,low,90
+X2,A,40,high,90

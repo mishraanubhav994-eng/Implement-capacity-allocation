@@ -1,0 +1,4 @@
+Allocated: 2, Unallocated: 3 (invalid rows: 0)
+exit_code=0
+expected: 0 [SYN-1 SYN-3] [50 0 0] [SYN-2 SYN-4 SYN-5]
+observed: 0 [SYN-1 SYN-3] [50 0 0] [SYN-2 SYN-4 SYN-5]

@@ -1,0 +1,9 @@
+shipment_id,input_line,reason
+SHIPMENT-0017,line 18,insufficient remaining capacity
+SHIPMENT-0024,line 25,insufficient remaining capacity
+SHIPMENT-0001,line 2,insufficient remaining capacity
+SHIPMENT-0005,line 6,insufficient remaining capacity
+SHIPMENT-0006,line 7,insufficient remaining capacity
+SHIPMENT-0009,line 10,insufficient remaining capacity
+SHIPMENT-0011,line 12,insufficient remaining capacity
+SHIPMENT-0012,line 13,insufficient remaining capacity

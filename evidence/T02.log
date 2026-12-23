@@ -1,0 +1,4 @@
+ERROR: file is empty: tests/inputs/synthetic_empty.csv
+exit_code=1
+expected: 1 1 0
+observed: 1 1 0

@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,exit 0; 16 allocated; loads A/B/C 48 45 49; 8 unallocated,0 16 [48 45 49] [0017 0024 0001 0005 0006 0009 0011 0012],PASS,evidence/T01.log
+T02,Empty input,exit 1; empty-file error; no output,1 1 0,PASS,evidence/T02.log
+T03,Capacity and zone limits,SYN-1 and SYN-3 fill vehicle to 50; SYN-2 SYN-4 SYN-5 unallocated,0 [SYN-1 SYN-3] [50 0 0] [SYN-2 SYN-4 SYN-5],PASS,evidence/T03.log
+T04,Invalid and missing values,exit 2; SYN-6 SYN-7 reported; SYN-8 allocated,2 [SYN-6 SYN-7] [SYN-8],PASS,evidence/T04.log
+T05,Missing file,exit 1; cannot-open error,1 1,PASS,evidence/T05.log

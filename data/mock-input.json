@@ -1,0 +1,170 @@
+[
+  {
+    "shipment_id": "SHIPMENT-0001",
+    "zone": "C",
+    "weight": 6,
+    "priority": "low",
+    "vehicle_capacity": 93
+  },
+  {
+    "shipment_id": "SHIPMENT-0002",
+    "zone": "A",
+    "weight": 3,
+    "priority": "low",
+    "vehicle_capacity": 82
+  },
+  {
+    "shipment_id": "SHIPMENT-0003",
+    "zone": "B",
+    "weight": 13,
+    "priority": "low",
+    "vehicle_capacity": 53
+  },
+  {
+    "shipment_id": "SHIPMENT-0004",
+    "zone": "B",
+    "weight": 4,
+    "priority": "high",
+    "vehicle_capacity": 62
+  },
+  {
+    "shipment_id": "SHIPMENT-0005",
+    "zone": "C",
+    "weight": 15,
+    "priority": "low",
+    "vehicle_capacity": 83
+  },
+  {
+    "shipment_id": "SHIPMENT-0006",
+    "zone": "C",
+    "weight": 3,
+    "priority": "low",
+    "vehicle_capacity": 64
+  },
+  {
+    "shipment_id": "SHIPMENT-0007",
+    "zone": "C",
+    "weight": 3,
+    "priority": "high",
+    "vehicle_capacity": 49
+  },
+  {
+    "shipment_id": "SHIPMENT-0008",
+    "zone": "A",
+    "weight": 9,
+    "priority": "medium",
+    "vehicle_capacity": 68
+  },
+  {
+    "shipment_id": "SHIPMENT-0009",
+    "zone": "B",
+    "weight": 15,
+    "priority": "low",
+    "vehicle_capacity": 38
+  },
+  {
+    "shipment_id": "SHIPMENT-0010",
+    "zone": "A",
+    "weight": 19,
+    "priority": "medium",
+    "vehicle_capacity": 75
+  },
+  {
+    "shipment_id": "SHIPMENT-0011",
+    "zone": "A",
+    "weight": 13,
+    "priority": "low",
+    "vehicle_capacity": 49
+  },
+  {
+    "shipment_id": "SHIPMENT-0012",
+    "zone": "B",
+    "weight": 18,
+    "priority": "low",
+    "vehicle_capacity": 74
+  },
+  {
+    "shipment_id": "SHIPMENT-0013",
+    "zone": "C",
+    "weight": 18,
+    "priority": "high",
+    "vehicle_capacity": 49
+  },
+  {
+    "shipment_id": "SHIPMENT-0014",
+    "zone": "A",
+    "weight": 6,
+    "priority": "high",
+    "vehicle_capacity": 54
+  },
+  {
+    "shipment_id": "SHIPMENT-0015",
+    "zone": "C",
+    "weight": 10,
+    "priority": "high",
+    "vehicle_capacity": 83
+  },
+  {
+    "shipment_id": "SHIPMENT-0016",
+    "zone": "A",
+    "weight": 4,
+    "priority": "high",
+    "vehicle_capacity": 96
+  },
+  {
+    "shipment_id": "SHIPMENT-0017",
+    "zone": "A",
+    "weight": 7,
+    "priority": "medium",
+    "vehicle_capacity": 65
+  },
+  {
+    "shipment_id": "SHIPMENT-0018",
+    "zone": "B",
+    "weight": 10,
+    "priority": "medium",
+    "vehicle_capacity": 90
+  },
+  {
+    "shipment_id": "SHIPMENT-0019",
+    "zone": "C",
+    "weight": 18,
+    "priority": "high",
+    "vehicle_capacity": 69
+  },
+  {
+    "shipment_id": "SHIPMENT-0020",
+    "zone": "A",
+    "weight": 6,
+    "priority": "high",
+    "vehicle_capacity": 86
+  },
+  {
+    "shipment_id": "SHIPMENT-0021",
+    "zone": "B",
+    "weight": 5,
+    "priority": "high",
+    "vehicle_capacity": 75
+  },
+  {
+    "shipment_id": "SHIPMENT-0022",
+    "zone": "B",
+    "weight": 13,
+    "priority": "high",
+    "vehicle_capacity": 40
+  },
+  {
+    "shipment_id": "SHIPMENT-0023",
+    "zone": "A",
+    "weight": 1,
+    "priority": "medium",
+    "vehicle_capacity": 50
+  },
+  {
+    "shipment_id": "SHIPMENT-0024",
+    "zone": "C",
+    "weight": 2,
+    "priority": "medium",
+    "vehicle_capacity": 52
+  }
+]
